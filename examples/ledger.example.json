@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "trip": {
+    "name": "Winter Europe Trip",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-10",
+    "local_timezone": "Europe/London"
+  },
+  "preferences": {
+    "reward_brand": "Amazon Pay E Gift Card",
+    "redemption_mode": "ask_each_time"
+  },
+  "cards": {
+    "1111": {
+      "label": "Primary Visa Credit",
+      "bank": "HDFC",
+      "portal_email": "you@example.com"
+    },
+    "2222": {
+      "label": "Add-on Visa Credit",
+      "bank": "HDFC",
+      "portal_email": "spouse@example.com"
+    }
+  },
+  "read_until": {
+    "email_primary": "2026-12-28T07:55:00Z",
+    "sms_primary": "2026-12-28T07:55:00Z",
+    "portal": "2026-12-28T07:50:00Z"
+  },
+  "portal": {
+    "1111": {
+      "spends_count": 5,
+      "qualifying_spend_inr": 42500.0,
+      "visa_partners_inr": 42500.0,
+      "general_atm_inr": 0.0,
+      "jetsetter": "Locked",
+      "selected_reward": "Amazon Pay E Gift Card",
+      "redeem_amount_inr": 0,
+      "redeem_button": "disabled",
+      "checked_at_utc": "2026-12-28T07:50:00Z"
+    },
+    "2222": {
+      "spends_count": 0,
+      "qualifying_spend_inr": 0.0,
+      "visa_partners_inr": 0.0,
+      "general_atm_inr": 0.0,
+      "jetsetter": "Locked",
+      "selected_reward": "Amazon Pay E Gift Card",
+      "redeem_amount_inr": 0,
+      "redeem_button": "disabled",
+      "checked_at_utc": "2026-12-28T07:50:00Z"
+    }
+  },
+  "items": [
+    {
+      "id": "2026-12-26T09:15:00Z-1111-485.50",
+      "card": "1111",
+      "timestamp_utc": "2026-12-26T09:15:00Z",
+      "merchant": "PRET A MANGER HEATHROW",
+      "amount_inr": 485.5,
+      "sources": ["email", "sms"],
+      "status": "counted",
+      "reason": "overseas in-person POS purchase",
+      "posted_on_portal": false
+    },
+    {
+      "id": "2026-12-26T14:30:00Z-1111-18500.00",
+      "card": "1111",
+      "timestamp_utc": "2026-12-26T14:30:00Z",
+      "merchant": "EXAMPLE GRAND HOTEL LONDON",
+      "amount_inr": 18500.0,
+      "sources": ["email", "sms"],
+      "status": "doubtful",
+      "reason": "probable check-in incidental hold; confirm on checkout folio",
+      "posted_on_portal": false
+    },
+    {
+      "id": "2026-12-26T18:10:00Z-1111-2140.00",
+      "card": "1111",
+      "timestamp_utc": "2026-12-26T18:10:00Z",
+      "merchant": "UBER TRIP",
+      "amount_inr": 2140.0,
+      "sources": ["email"],
+      "status": "excluded",
+      "reason": "ride-hailing is classified as online and excluded",
+      "posted_on_portal": false
+    },
+    {
+      "id": "2026-12-27T11:05:00Z-2222-3200.00",
+      "card": "2222",
+      "timestamp_utc": "2026-12-27T11:05:00Z",
+      "merchant": "BRITISH MUSEUM SHOP",
+      "amount_inr": 3200.0,
+      "sources": ["email", "sms"],
+      "status": "counted",
+      "reason": "overseas in-person POS purchase",
+      "posted_on_portal": false
+    }
+  ],
+  "safe_totals": {
+    "1111": {
+      "safe_count": 6,
+      "safe_spend_inr": 42985.5,
+      "remaining_txns_for_jetsetter": 14,
+      "remaining_inr_for_jetsetter": 57014.5,
+      "doubtful_inr": 18500.0
+    },
+    "2222": {
+      "safe_count": 1,
+      "safe_spend_inr": 3200.0,
+      "remaining_txns_for_jetsetter": 19,
+      "remaining_inr_for_jetsetter": 96800.0,
+      "doubtful_inr": 0.0
+    }
+  },
+  "redemptions": [
+    {
+      "date_utc": "2026-12-20T13:30:00Z",
+      "card": "1111",
+      "brand": "Amazon Pay E Gift Card",
+      "amount_inr": 4000,
+      "portal_email": "you@example.com",
+      "order_confirmation_received": true
+    }
+  ]
+}

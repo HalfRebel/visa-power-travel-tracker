@@ -1,0 +1,28 @@
+# Personal state & credentials — NEVER commit these!
+ledger.json
+ledger.*.json
+!examples/ledger.example.json
+*state*.json
+*.bak
+.env
+.env.*
+*token*
+*secret*
+*credentials*
+*cookies*
+*.log
+*.csv
+*.har
+
+# Portal screenshots, voucher PDFs, and local proofs (may contain gift card PINs!)
+proofs/
+screenshots/
+artifacts/
+*.png
+*.pdf
+
+# Python / OS noise
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
