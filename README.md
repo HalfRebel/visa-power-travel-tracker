@@ -1,6 +1,8 @@
-# Visa Power Travel Tracker — Capture Up to 20.5% Back on Foreign Travel, Hands-Free
+# Automate Visa Power Travel With Your AI Agent
 
-**Traveling outside India with Indian Visa cards? [Visa Power Travel](https://www.visapowertravel.com) (`visapowertravel.com`) can return ₹20,500+ per card in Amazon Pay or Air India vouchers on normal trip spend — and up to ₹50,000 per card, *on top of* your bank's regular reward points.**
+**Track multiple Indian Visa cards abroad, hit every ₹10,000 milestone without spreadsheets, and redeem vouchers automatically.**
+
+With **[Visa Power Travel](https://www.visapowertravel.com)** (`visapowertravel.com`), each registered Indian Visa card can earn ₹20,500+ in Amazon Pay or Air India vouchers on ₹1,00,000 of overseas phone Tap-to-Pay spend — and up to ₹50,000 per card, *on top of* your bank's regular reward points.
 
 ### Why Visa Power Travel is worth setting up
 On **each registered Indian Visa card** (credit, debit, prepaid — including **add-on cards** with distinct card numbers, up to 5 cards per account):
